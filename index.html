@@ -2,9 +2,144 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/png" href="/assets/seed_logo.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Purple Seed Studio</title>
+    <link rel="icon" type="image/png" href="/assets/seed_logo.png" />
+    <link rel="apple-touch-icon" href="/assets/seed_logo.png" />
+    <link rel="canonical" href="https://purpleseedstudio.com/" />
+
+    <title>Purple Seed Studio | AI &amp; Cloud Security Architect</title>
+    <meta
+      name="description"
+      content="Take your AI from working pilot to private, compliant production. AI Production Readiness Reviews, AI &amp; RAG Security Audits, and private AI engineering."
+    />
+    <meta name="author" content="Marco Celeri, Purple Seed Studio" />
+    <meta
+      name="robots"
+      content="index, follow, max-image-preview:large, max-snippet:-1"
+    />
+    <meta name="theme-color" content="#60337c" />
+
+    <!-- Open Graph (LinkedIn, Slack, Facebook) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Purple Seed Studio" />
+    <meta property="og:url" content="https://purpleseedstudio.com/" />
+    <meta
+      property="og:title"
+      content="Purple Seed Studio | AI &amp; Cloud Security Architect"
+    />
+    <meta
+      property="og:description"
+      content="Take your AI from working pilot to private, compliant production. Production readiness reviews, AI &amp; RAG security audits, and private AI engineering."
+    />
+    <meta property="og:image" content="https://purpleseedstudio.com/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Purple Seed Studio | AI &amp; Cloud Security Architect"
+    />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="it_IT" />
+    <meta property="og:locale:alternate" content="es_ES" />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Purple Seed Studio | AI &amp; Cloud Security Architect"
+    />
+    <meta
+      name="twitter:description"
+      content="Take your AI from working pilot to private, compliant production. Production readiness reviews, AI &amp; RAG security audits, and private AI engineering."
+    />
+    <meta name="twitter:image" content="https://purpleseedstudio.com/og-image.png" />
+    <meta
+      name="twitter:image:alt"
+      content="Purple Seed Studio | AI &amp; Cloud Security Architect"
+    />
+
+    <!-- Structured Data (Schema.org JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "ProfessionalService",
+            "@id": "https://purpleseedstudio.com/#organization",
+            "name": "Purple Seed Studio",
+            "url": "https://purpleseedstudio.com/",
+            "logo": "https://purpleseedstudio.com/assets/seed_logo.png",
+            "image": "https://purpleseedstudio.com/og-image.png",
+            "description": "AI & Cloud Security Architect helping startups and engineering teams take AI from working pilot to private, compliant production.",
+            "email": "info@purpleseedstudio.com",
+            "founder": {
+              "@id": "https://purpleseedstudio.com/#person"
+            },
+            "areaServed": ["EU", "Worldwide"],
+            "availableLanguage": ["English", "Italian", "Spanish"],
+            "sameAs": [
+              "https://www.linkedin.com/in/marco-celeri-61730b55",
+              "https://encoderlab.dev/",
+              "https://github.com/mceleri"
+            ],
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "AI & Cloud Security Services",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI Production Readiness Review",
+                    "description": "Fixed-fee 1–2 day static review of architecture, cloud setup, data and AI flows, and critical code paths before onboarding B2B accounts or scaling."
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI & RAG Security Quick Audit",
+                    "description": "Fixed-fee 3–5 day technical architectural, cloud, and AI security review grounded in OWASP LLM Top 10 and Threat Modeling."
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI Hardening & Custom Engineering",
+                    "description": "Hands-on sprint or retainer engineering for private AI/RAG pipelines, custom models, AI gateways, PII redaction, tenant isolation, and cloud hardening."
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://purpleseedstudio.com/#person",
+            "name": "Marco Celeri",
+            "jobTitle": "AI & Cloud Security Architect",
+            "worksFor": {
+              "@id": "https://purpleseedstudio.com/#organization"
+            },
+            "sameAs": [
+              "https://www.linkedin.com/in/marco-celeri-61730b55",
+              "https://github.com/mceleri"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://purpleseedstudio.com/#website",
+            "name": "Purple Seed Studio",
+            "url": "https://purpleseedstudio.com/",
+            "inLanguage": ["en", "it", "es"],
+            "publisher": {
+              "@id": "https://purpleseedstudio.com/#organization"
+            }
+          }
+        ]
+      }
+    </script>
+
     <!-- Google Fonts: Space Grotesk for Tech Brand headings, Plus Jakarta Sans for UI/body, JetBrains Mono for Code -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -12,11 +147,70 @@
       href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700;800&display=swap"
       rel="stylesheet"
     />
-    <script type="module" crossorigin src="/assets/index-DNdC2LPP.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-79j2wTBm.css">
+    <script type="module" crossorigin src="/assets/index-Dy-lEsbm.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CPbBwYyL.css">
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <main>
+        <h1>Take your AI from working pilot to private, compliant production.</h1>
+        <p>
+          Purple Seed Studio | AI &amp; Cloud Security Architect. Your MVP proved the idea. Now real
+          customers, security reviews, and privacy requirements are in the way. I help startups and
+          engineering teams audit, harden, and scale private AI and RAG systems in their own cloud
+          or on-premise environment. 15+ years in enterprise systems.
+        </p>
+        <section id="services">
+          <h2>Services</h2>
+          <article>
+            <h3>AI Production Readiness Review</h3>
+            <p>
+              Fixed-fee 1–2 day senior second opinion covering architecture, cloud setup, data and
+              AI flows, and critical code paths.
+            </p>
+          </article>
+          <article>
+            <h3>AI &amp; RAG Security Quick Audit</h3>
+            <p>
+              Fixed-fee 3–5 day technical architectural, cloud, and AI security review grounded in
+              OWASP LLM Top 10 and Threat Modeling.
+            </p>
+          </article>
+          <article>
+            <h3>AI Hardening &amp; Custom Engineering</h3>
+            <p>
+              Sprint-based or retainer engineering for private AI/RAG pipelines, custom models
+              (embeddings, rerankers, classifiers), AI gateways, PII redaction, tenant isolation,
+              and cloud/Linux hardening.
+            </p>
+          </article>
+        </section>
+        <section id="projects">
+          <h2>Featured Projects</h2>
+          <ul>
+            <li>
+              <a href="https://encoderlab.dev/">EncoderLab: Domain-Specific Encoder Fine-Tuning</a>
+            </li>
+            <li>
+              <a href="https://github.com/mceleri/attenuated-agent-budgets">
+                X402 Extension: Attenuated Agent Budgets
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/mceleri/MySpendLens">
+                MySpendLens: In-Browser AI Expense Tracker
+              </a>
+            </li>
+          </ul>
+        </section>
+        <section id="connect">
+          <h2>Connect</h2>
+          <p>
+            Contact: <a href="mailto:info@purpleseedstudio.com">info@purpleseedstudio.com</a>.
+            Based in Spain (CET/CEST). English, Spanish, Italian.
+          </p>
+        </section>
+      </main>
+    </div>
   </body>
 </html>
-
